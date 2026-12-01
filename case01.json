@@ -1,0 +1,878 @@
+{
+  "name": "case01",
+  "lockers": [
+    "O",
+    "H1",
+    "H2",
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "transshipment_lockers": {
+    "H1": 0.5,
+    "H2": 0.6
+  },
+  "max_transshipment_lockers": 2,
+  "max_job_distance": 2.2,
+  "van_capacity": 2,
+  "period_boundaries": [
+    0,
+    240,
+    480,
+    720
+  ],
+  "parcels": [
+    {
+      "id": "k1",
+      "origin": "O",
+      "destination": "D1"
+    },
+    {
+      "id": "k2",
+      "origin": "O",
+      "destination": "D2"
+    },
+    {
+      "id": "k3",
+      "origin": "H1",
+      "destination": "D3"
+    },
+    {
+      "id": "k4",
+      "origin": "H1",
+      "destination": "D4"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "O->H1",
+      "origin": "O",
+      "destination": "H1",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "H1->D1",
+      "origin": "H1",
+      "destination": "D1",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "O->H2",
+      "origin": "O",
+      "destination": "H2",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "H2->D2",
+      "origin": "H2",
+      "destination": "D2",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "H1->H2",
+      "origin": "H1",
+      "destination": "H2",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "H2->D3",
+      "origin": "H2",
+      "destination": "D3",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "H2->H1",
+      "origin": "H2",
+      "destination": "H1",
+      "length": 1,
+      "cost": 0.1
+    },
+    {
+      "id": "H2->D4",
+      "origin": "H2",
+      "destination": "D4",
+      "length": 1,
+      "cost": 0.1
+    }
+  ],
+  "crowdshippers": [
+    {
+      "id": "c1",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "O",
+          "time": 10
+        },
+        {
+          "locker": "H1",
+          "time": 30
+        },
+        {
+          "locker": "D1",
+          "time": 60
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "O",
+          "time": 15
+        },
+        {
+          "locker": "H2",
+          "time": 35
+        },
+        {
+          "locker": "D2",
+          "time": 65
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H1",
+          "time": 20
+        },
+        {
+          "locker": "H2",
+          "time": 40
+        },
+        {
+          "locker": "D3",
+          "time": 70
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H1",
+          "time": 250
+        },
+        {
+          "locker": "H2",
+          "time": 265
+        },
+        {
+          "locker": "D2",
+          "time": 290
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H2",
+          "time": 255
+        },
+        {
+          "locker": "H1",
+          "time": 270
+        },
+        {
+          "locker": "D1",
+          "time": 295
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H2",
+          "time": 272
+        },
+        {
+          "locker": "D3",
+          "time": 300
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "O",
+          "time": 490
+        },
+        {
+          "locker": "H1",
+          "time": 505
+        },
+        {
+          "locker": "D1",
+          "time": 530
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "O",
+          "time": 495
+        },
+        {
+          "locker": "H2",
+          "time": 510
+        },
+        {
+          "locker": "D2",
+          "time": 535
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H1",
+          "time": 500
+        },
+        {
+          "locker": "H2",
+          "time": 515
+        },
+        {
+          "locker": "D3",
+          "time": 540
+        }
+      ]
+    },
+    {
+      "id": "c10",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H1",
+          "time": 25
+        },
+        {
+          "locker": "H2",
+          "time": 45
+        },
+        {
+          "locker": "D4",
+          "time": 75
+        }
+      ]
+    },
+    {
+      "id": "c11",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H2",
+          "time": 275
+        },
+        {
+          "locker": "D4",
+          "time": 305
+        }
+      ]
+    },
+    {
+      "id": "c12",
+      "outside_weight": 1,
+      "visits": [
+        {
+          "locker": "H1",
+          "time": 502
+        },
+        {
+          "locker": "H2",
+          "time": 520
+        },
+        {
+          "locker": "D4",
+          "time": 550
+        }
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "crowdshipper": "c1",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c1",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 3,
+      "payment": 3.5
+    },
+    {
+      "crowdshipper": "c1",
+      "parcel": "k1",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c1",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c1",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c1",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c2",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c2",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c2",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 3,
+      "payment": 3.5
+    },
+    {
+      "crowdshipper": "c2",
+      "parcel": "k2",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c2",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c2",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c3",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c3",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c3",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c3",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 3,
+      "payment": 3.5
+    },
+    {
+      "crowdshipper": "c3",
+      "parcel": "k3",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c3",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c4",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c4",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c4",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c4",
+      "parcel": "k2",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c4",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c4",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c5",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c5",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c5",
+      "parcel": "k1",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c5",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c5",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c5",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c6",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c7",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c7",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 99,
+      "payment": 7
+    },
+    {
+      "crowdshipper": "c7",
+      "parcel": "k1",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c7",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c7",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c7",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c8",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c8",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c8",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 99,
+      "payment": 7
+    },
+    {
+      "crowdshipper": "c8",
+      "parcel": "k2",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c8",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c8",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c9",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c9",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c9",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c9",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 99,
+      "payment": 7
+    },
+    {
+      "crowdshipper": "c9",
+      "parcel": "k3",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c9",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c10",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c10",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c10",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c10",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c10",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 3,
+      "payment": 3.5
+    },
+    {
+      "crowdshipper": "c10",
+      "parcel": "k4",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c11",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 19,
+      "payment": 1.2
+    },
+    {
+      "crowdshipper": "c12",
+      "parcel": "k1",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c12",
+      "parcel": "k2",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c12",
+      "parcel": "k3",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c12",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 1,
+      "weight": 1,
+      "payment": 1
+    },
+    {
+      "crowdshipper": "c12",
+      "parcel": "k4",
+      "pickup": 0,
+      "dropoff": 2,
+      "weight": 99,
+      "payment": 7
+    },
+    {
+      "crowdshipper": "c12",
+      "parcel": "k4",
+      "pickup": 1,
+      "dropoff": 2,
+      "weight": 19,
+      "payment": 1.2
+    }
+  ],
+  "van_routes": [
+    {
+      "id": "r1",
+      "cost": 2.2,
+      "visits": [
+        {
+          "locker": "H1",
+          "arrival": 245,
+          "departure": 245
+        },
+        {
+          "locker": "H2",
+          "arrival": 250,
+          "departure": 250
+        },
+        {
+          "locker": "H1",
+          "arrival": 260,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "cost": 1.8,
+      "visits": [
+        {
+          "locker": "H1",
+          "arrival": 252,
+          "departure": 252
+        },
+        {
+          "locker": "H2",
+          "arrival": 258,
+          "departure": 258
+        },
+        {
+          "locker": "H1",
+          "arrival": 264,
+          "departure": null
+        }
+      ]
+    },
+    {
+      "id": "r3",
+      "cost": 1.35,
+      "visits": [
+        {
+          "locker": "H1",
+          "arrival": 280,
+          "departure": 280
+        },
+        {
+          "locker": "H2",
+          "arrival": 286,
+          "departure": 286
+        },
+        {
+          "locker": "H1",
+          "arrival": 292,
+          "departure": null
+        }
+      ]
+    }
+  ]
+}
