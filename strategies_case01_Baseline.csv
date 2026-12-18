@@ -1,4 +1,4 @@
-l,parcel,morning,afternoon,evening,success,payment,crowd_moves,van_moves,menus,van_trip
+s,parcel,morning,afternoon,evening,success,payment,crowd_moves,van_moves,menus,van_trip
 1,k1,-,-,m7  c7: O->D1 (99%),0.99,6.93,0.99,0.0,['m7'],
 2,k1,m1  c1: O->H1 (50%),-,m8  c7: H1->D1 (95%),0.475,1.64,0.975,0.0,"['m1', 'm8']",
 3,k1,m1  c1: O->H1 (50%),m6  c5: H1->D1 (95%),-,0.475,1.64,0.975,0.0,"['m1', 'm6']",
